@@ -4,7 +4,7 @@ T9 APK Tools is a local utility. There is no account, no analytics service, no
 advertising SDK, and no project-operated backend. The app does not sell or share
 data, and it does not try to identify you.
 
-This note describes what the current app (`dev.t9.apktools`, version 1.1.x)
+This note describes what the current app (`dev.t9.apktools`, version 1.2.0)
 actually does. It is a plain-language engineering note, not a legal compliance
 statement.
 
@@ -204,5 +204,5 @@ exploit details.
 
 This note is kept with the app's documentation. If the app's data handling
 changes, the note should change in the same pull request. The current behavior
-described here is for version 1.1.x. Documentation corrections are welcome via
+described here is for version 1.2.0. Documentation corrections are welcome via
 the same issue tracker.
